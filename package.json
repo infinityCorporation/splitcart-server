@@ -1,0 +1,14 @@
+{
+  "name": "splitcart-server",
+  "version": "1.0.0",
+  "description": "This project is the backend server for splitcart serving the client-side site.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Evan Frisbie",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
