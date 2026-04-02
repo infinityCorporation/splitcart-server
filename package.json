@@ -4,7 +4,7 @@
   "description": "This project is the backend server for splitcart serving the client-side site.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node index.js"
   },
   "author": "Evan Frisbie",
   "license": "ISC",
